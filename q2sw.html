@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <style>
+    * {
+      font-family: Poppins
+    }
+
+    body {
+      background: url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/053bbc8c-f68a-4a6f-ac1e-73adfc595e01/O.B.+Montessori+Center+Grade+School+Primary?format=2500w");
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+
+    .overlay {
+      background-color: rgba(255, 255, 255, 0.85);
+      border-radius: 10px;
+    }
+
+    .navbar-dark {
+      background-color: #1f2328;
+    }
+
+    .table thead {
+      background-color: #d9ecff;
+    }
+
+    .card {
+      border-radius: 10px;
+    }
+
+    .btn-primary {
+      background-color: #0d6efd;
+    }
+  </style>
+</head>
+<body>
+
+
+<nav class="navbar navbar-dark px-4">
+  <div class="d-flex align-items-center">
+    <span class="text-white">Contact Us</span>
+  </div>
+
+  <form class="d-flex">
+    <input class="form-control me-2" type="search" placeholder="Search">
+    <button class="btn btn-primary" type="submit">Search</button>
+  </form>
+</nav>
+
+
+<div class="container my-5">
+  <div class="row g-4 align-items-start">
+
+
+    <div class="col-lg-7">
+      <div class="overlay p-4">
+        <h4 class="text-center mb-3">School Office Hours</h4>
+
+        <table class="table table-bordered text-center align-middle">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Office Hours</th>
+              <th>Department</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>8:00 AM – 4:00 PM</td>
+              <td>Registrar's Office</td>
+            </tr>
+            <tr>
+              <td>Tuesday</td>
+              <td>8:00 AM – 4:00 PM</td>
+              <td>Accounting Office</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>8:00 AM – 4:00 PM</td>
+              <td>Guidance Office</td>
+            </tr>
+            <tr>
+              <td>Thursday</td>
+              <td>8:00 AM – 4:00 PM</td>
+              <td>Principal's Office</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>8:00 AM – 3:00 PM</td>
+              <td>Admin Office</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+
+    <div class="col-lg-5">
+      <div class="card shadow">
+        <div class="card-body p-4">
+          <h4 class="text-center mb-4">Contact Us</h4>
+
+          <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="Enter your full name">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" placeholder="Enter your email">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-control" placeholder="Enter subject">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" placeholder="Type your message here"></textarea>
+          </div>
+
+          <button class="btn btn-primary w-100">Send Message</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
